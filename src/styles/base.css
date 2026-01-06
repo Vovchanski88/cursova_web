@@ -1,0 +1,23 @@
+/* Загальні стилі */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: "Times New Roman", sans-serif;
+    color: #333;
+    background: url('../../public/image/background.png') no-repeat center center fixed;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+}
+
+.container {
+    flex: 1;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}

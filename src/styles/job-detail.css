@@ -1,0 +1,29 @@
+.job-detail-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.company-logo {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+.job-info {
+    flex: 1;
+}
+
+.apply-button {
+    background: #0073e6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.apply-button:hover {
+    background: #005bb5;
+}

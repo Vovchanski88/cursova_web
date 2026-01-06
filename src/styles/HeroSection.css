@@ -1,0 +1,45 @@
+.heroSection {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, rgba(245,247,250,0.9) 0%, rgba(195,207,226,0.9) 100%);
+    border-radius: 16px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.heroSection h1 {
+    font-size: 2.8rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.heroSection h2 {
+    font-size: 1.8rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.heroSection p {
+    font-size: 1.2rem;
+    color: #444;
+}
+
+@media (max-width: 768px) {
+    .heroSection {
+        padding: 20px 10px;
+        margin-bottom: 20px;
+    }
+
+    .heroSection h1 {
+        font-size: 1.8rem;
+    }
+
+    .heroSection h2 {
+        font-size: 1.2rem;
+    }
+
+    .heroSection p {
+        font-size: 1rem;
+    }
+}

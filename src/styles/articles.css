@@ -1,0 +1,58 @@
+.articlesSection {
+    margin: 40px 0;
+    padding: 20px;
+}
+
+.articlesGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.articleCard {
+    width: 48%;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.articleCard:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.articleImage {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.articleCard h3 {
+    font-size: 18px;
+    color: #0073e6;
+    margin: 10px;
+}
+
+.articleCard p {
+    color: #555;
+    margin: 0 10px 10px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px; /* Менші відступи на малих екранах */
+    }
+
+    .article-image {
+        max-height: 250px; /* Менша висота зображення */
+    }
+
+    .articleCard {
+        width: 100%; /* Картки займають всю ширину на малих екранах */
+    }
+}
